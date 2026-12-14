@@ -1,0 +1,4 @@
+interface:
+  display_name: "转帖视觉灵感库"
+  short_description: "按时间查找 X 转帖，拆解设计资源、动效与提示词，增量整理为离线灵感库"
+  default_prompt: "使用 $x-repost-curator 整理我指定时段的 X 设计转帖，接续现有进度，核实链接并交付可离线浏览的视觉灵感库。"

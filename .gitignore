@@ -1,0 +1,23 @@
+# Only publish reviewed skill sources and synthetic tests.
+*
+!.gitignore
+!README.md
+!skills/
+!skills/x-repost-curator/
+!skills/x-repost-curator/SKILL.md
+!skills/x-repost-curator/agents/
+!skills/x-repost-curator/agents/openai.yaml
+!skills/x-repost-curator/scripts/
+!skills/x-repost-curator/scripts/curator.py
+!skills/x-repost-curator/scripts/gallery.py
+!skills/x-repost-curator/scripts/media.py
+!skills/x-repost-curator/scripts/legacy.py
+!skills/x-repost-curator/scripts/check_offline.cjs
+!skills/x-repost-curator/assets/
+!skills/x-repost-curator/assets/gallery.template
+!skills/x-repost-curator/references/
+!skills/x-repost-curator/references/*.md
+!tests/
+!tests/test_curator.py
+!tests/sample.json
+!tests/example.py

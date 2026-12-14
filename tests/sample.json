@@ -1,0 +1,47 @@
+{
+  "key": "sample-page-01",
+  "next": "示例末页",
+  "posts": [
+    {
+      "url": "https://x.com/fictional_ui/status/101",
+      "published": "2025-02-28T19:30:00Z",
+      "evidence": "虚构转帖页第一屏，用于测试",
+      "links": ["https://example.org/ui?utm_source=sample"],
+      "expected": 2
+    },
+    {
+      "url": "https://twitter.com/fictional_lab/status/202",
+      "published": "2025-04-08",
+      "reposted": "2025-05-11",
+      "evidence": "虚构转帖页第二屏，用于测试",
+      "links": ["https://example.org/ui"]
+    }
+  ],
+  "items": [
+    {
+      "id": "ink-press",
+      "posts": ["101", "202"],
+      "title": "墨色按键",
+      "category": "组件",
+      "effect": "主按钮的阴影随按压收短",
+      "why": "顶面下移时文字和表面一起移动，底座留在原地，手感来自两者的位移差。",
+      "how": ["先把键帽和底座分为两层。", "按下时平移键帽，保持点击区域和焦点轮廓固定。"],
+      "prompt": "设计纸白底上的墨色按键，按压时顶面下移两个像素，松手复位，给键盘用户保留焦点。",
+      "link": "https://example.org/ui"
+    },
+    {
+      "id": "ink-progress",
+      "posts": ["101"],
+      "title": "窄边进度指示",
+      "category": "动效",
+      "effect": "同一个组件页面展示的另一种动作",
+      "why": "进度沿底边推进，按钮文字始终位于中间。",
+      "how": ["预留两像素轨道。", "让轨道宽度跟随真实任务进度。"],
+      "link": "https://example.org/ui",
+      "caveat": "本例为虚构测试内容。"
+    }
+  ],
+  "checks": [
+    {"url":"https://example.org/ui", "status":"ok", "note":"测试夹具模拟同页收录两件作品。"}
+  ]
+}
